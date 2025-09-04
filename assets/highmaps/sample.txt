@@ -1,0 +1,8 @@
+https://www.highcharts.com/maps/demo/rich-info
+https://www.highcharts.com/maps/demo/data-class-two-ranges
+https://docs.google.com/spreadsheets/d/14632VxDAT-TAL06ICnoLsV_JyvjEBXdVY-J34br5iXY/edit#gid=0
+
+https://developers.google.com/maps/documentation/javascript/examples/infowindow-simple
+
+https://developers.google.com/maps/documentation/javascript/examples/icon-complex
+https://jsfiddle.net/user2314737/pmh9s4s6/

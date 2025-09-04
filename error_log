@@ -1,0 +1,7 @@
+[17-Jul-2019 15:00:23 Asia/Jakarta] PHP Fatal error:  Call to a member function row() on boolean in /home/u6595778/public_html/pajero/application/models/Konfigurasi_model.php on line 25
+[17-Jul-2019 15:00:25 Asia/Jakarta] PHP Fatal error:  Call to a member function row() on boolean in /home/u6595778/public_html/pajero/application/models/Konfigurasi_model.php on line 25
+[24-Jul-2019 14:34:12 Asia/Jakarta] PHP Fatal error:  Call to a member function display_errors() on null in /home/u6595778/public_html/pajero/application/controllers/admin/Fasilitas.php on line 87
+[24-Jul-2019 14:42:01 Asia/Jakarta] PHP Fatal error:  Call to a member function display_errors() on null in /home/u6595778/public_html/pajero/application/controllers/admin/Fasilitas.php on line 87
+[24-Jul-2019 14:42:12 Asia/Jakarta] PHP Fatal error:  Call to a member function display_errors() on null in /home/u6595778/public_html/pajero/application/controllers/admin/Fasilitas.php on line 87
+[24-Jul-2019 14:56:08 Asia/Jakarta] PHP Fatal error:  Call to a member function display_errors() on null in /home/u6595778/public_html/pajero/application/controllers/admin/Fasilitas.php on line 87
+[03-Sep-2025 21:45:13 Asia/Jakarta] PHP Fatal error:  Call to a member function result() on boolean in /home/puskes57/public_html/lansiahebat/application/models/P_esensial_model.php on line 21

@@ -1,0 +1,33 @@
+@media print {
+	body, .table {
+		font-size: 12px !important;
+		font-family: Arial;
+	}
+	td, th {
+		padding: 5px 10px !important;
+		text-align: left;
+		vertical-align: top;
+	}
+	th {
+		background-color: #F5F5F5;
+		font-weight: bold;
+	}
+	.invoice {
+		overflow: hidden;
+		width: 18cm !important;
+	}
+}
+
+body, .table {
+	font-size: 12px !important;
+	font-family: Arial;
+}
+td, th {
+	padding: 5px 10px !important;
+	text-align: left;
+	vertical-align: top;
+}
+th {
+	background-color: #F5F5F5;
+	font-weight: bold;
+}
